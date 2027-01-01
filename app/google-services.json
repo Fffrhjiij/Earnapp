@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "445848310680",
+    "project_id": "earn-397db",
+    "storage_bucket": "earn-397db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:445848310680:android:8f4ebe71c622eec54f51ed",
+        "android_client_info": {
+          "package_name": "com.earnapp.rewards"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAe6sEAJeIWiNr5_PloKNasl2T-2zOUIqc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
